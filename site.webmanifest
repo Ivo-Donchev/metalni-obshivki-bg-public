@@ -1,0 +1,13 @@
+{
+  "name": "Метални обшивки – Централен Балкан",
+  "short_name": "Обшивки",
+  "lang": "bg",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f2b46",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
